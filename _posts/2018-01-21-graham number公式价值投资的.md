@@ -6,7 +6,26 @@ categories: ["金融", "技术指标"]
 math: true
 ---
 
-[![no img]](http://127.0.0.1/wp-content/uploads/2018/01/upload-66e71217-1351-4dfd-ba5b-923d3d554a67.jpg)
+格雷厄姆的防御型投资标准应该蛮族如下条件
+1. $$ P/E \le 15 (市盈率不超过15倍) $$
+1. $$ P/B \le 1.5(市净率不超过1.5倍) $$
+1. $$ P/E \times P/B \le 22.5 (两者乘机不超过22.5) $$
+
+
+核心公式推导
+
+从 $ P/E \times P/B \le 22.5 $ 出发：
+
+$$ \frac{P}{E} \times \frac{P}{B} \le 22.5 $$
+展开得：
+
+$$ \frac{P^2}{E \times B}  \le 22.5$$
+因此最大合理价格:
+
+$$ P \le \sqrt{22.5 \times EPS \times BVPS} $$
+
+1. EPS 每股收益
+1. BVPS 每股净资产
 
 Earning Per Share ： 每股收益。
 
