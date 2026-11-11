@@ -2,7 +2,7 @@
 layout: post
 title: "Spring AOP 编程"
 date: "2021-10-04"
-categories: 
+categories:
   - "数学"
 ---
 
@@ -196,13 +196,6 @@ public class AppConfig {
 
 可以看到我们并没有修改Boy 和 Girl 类的 Buy 方法，也没有修改测试类的代码，几乎是完全无侵入式地实现了需求。这就是 AOP 的“神奇”之处。
 
- 
-
- 
-
- 
-
- 
 
  
 
